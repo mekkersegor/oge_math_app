@@ -75,8 +75,9 @@ class SectionScreen extends StatelessWidget {
       body: CustomScrollView(
         slivers: [
           SliverAppBar(
-            expandedHeight: 120,
+            expandedHeight: 56,
             pinned: true,
+            floating: false,
             title: Hero(
               tag: 'section_${section.id}',
               child: Material(
